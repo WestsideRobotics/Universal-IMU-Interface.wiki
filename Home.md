@@ -171,7 +171,7 @@ The following sections cover these topics in order.
 
 There are **three ways** to describe the Hub's orientation, using IMU parameters.  One is for Orthogonal mounting, and two are for Non-Orthogonal mounting. Choose the simplest method that applies to your robot.
 
-In the FTC Blocks menu, under `Sensors` and `IMU`, see the three methods for specifying parameters based on your simplest description of the Hub's orientation on the robot.
+In the FTC Blocks menu, under `Sensors` and `IMU`, see the three methods for specifying parameters:
 
 [[/Images/045-Blocks-parameters-toolbox-labels.png]]
 
