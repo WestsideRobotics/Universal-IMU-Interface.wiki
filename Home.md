@@ -3,7 +3,7 @@
 
 _Rough draft for FTC Tech Team review, dated 11/11/22.  Updated 11/13/22_
 
-_11-14-22 added note about Hub axes changed from legacy BNO055 drivers: switch X and Y._
+_11-14-22 added note about Hub axes changed from legacy BNO055 drivers: X and Y now rotated CW._
 
 In September 2022, REV Robotics began shipping its new [**Control Hub**](https://www.revrobotics.com/rev-31-1595/), with a different internal Inertial Measurement Unit (IMU). An IMU can measure many aspects of device motion; here we focus on **rotation**.
 
@@ -112,7 +112,7 @@ _Tip: place a tape label "FRONT" at the **team-agreed front face** or front edge
 
 This tutorial will **not** discuss the FTC [Field Coordinate System](https://github.com/FIRST-Tech-Challenge/FtcRobotController/blob/master/FtcRobotController/src/main/java/org/firstinspires/ftc/robotcontroller/external/samples/FTC_FieldCoordinateSystemDefinition.pdf).  Your OpModes might relate robot orientation to the overall field or ['global coordinates'](https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/Vuforia-for-Blocks#vuforia-introduction) for navigation, but that's beyond the focus here on using the IMU.
 
-_The Hub axes described above are **not the same** as those used for legacy BNO055 IMU drivers; the X and Y axes are switched._
+_The Hub axes described above are **not the same** as those used for legacy BNO055 IMU drivers; the X and Y axes are now rotated 90 degrees clockwise looking at the logo (negative Z-axis rotation)._
 
 <p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Universal-IMU-Interface/wiki#Introduction---Universal-IMU-Interface]]</i><p>
 
