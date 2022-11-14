@@ -1,7 +1,7 @@
 
 ## Introduction - Universal IMU Interface
 
-_Rough draft for FTC Tech Team review, dated 11/11/22_
+_Rough draft for FTC Tech Team review, dated 11/11/22.  Updated 11/13/22_
 
 In September 2022, REV Robotics began shipping its new [**Control Hub**](https://www.revrobotics.com/rev-31-1595/), with a different internal Inertial Measurement Unit (IMU). An IMU can measure many aspects of device motion; here we focus on **rotation**.
 
@@ -49,8 +49,12 @@ Heading is preserved between OpMode runs, unless the robot or Robot Controller (
 _Heading can drift slowly over time.  An absolute reference is not available from gravity or from a magnetometer,  which can be affected by nearby motors.  This 'Yaw drift' is discussed below._
 
 The IMU can help with more than Heading!  Some FTC games have placed robots on **tilted surfaces**:
+
 <p align="center">
 [[/Images/002-tilted-games.png]]<br><i>Block Party! - - - FIRST Res-Q - - - Relic Recovery</i></p>
+
+<p align="center">
+[[/Images/003-tilted-games-2.png]]<br><i>Face Off! - - - Get Over It!</i></p>
 
 Such fields, and special circumstances in **any** FTC game, may cause teams to seek IMU readings for **Pitch** and **Roll** angles.
 
@@ -58,7 +62,7 @@ Examples might include:
 - robot's left wheels are raised, on an obstacle
 - robot is tilted forward on its front 4 wheels (of 6-wheel West Coast Drive)
 - robot has tipped over (!)
-- old Expansion Hub is mounted on a tilting mechanism
+- robot's secondary Expansion Hub (with IMU) is mounted on a tilting mechanism
 
 The FTC SDK can also provide values for **angular velocity**, which is the rate of change (degrees per second) for Roll, Pitch or Yaw.
 
@@ -80,9 +84,9 @@ In a connected DS app, touch the 3-dots icon at top right, then touch `Configure
 
 **Purple**: The default device name is "imu", used by all Sample OpModes for Blocks and Java.  You may enter a custom name here, but then **update** all your OpModes that reference an IMU.
 
-When done, save and activate this configuration.
+When done, **save** and **activate** this configuration.
 
-If any Blocks OpMode is open at the computer's browser programming screen, close and re-open it to capture this new configuration.
+_If a Blocks OpMode is open at the computer's programming screen, close and re-open that OpMode to capture this new configuration.  Blocks are provided only for devices in the configuration that's active **upon opening** an OpMode._
 
 <p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Universal-IMU-Interface/wiki#Introduction---Universal-IMU-Interface]]</i><p>
 
