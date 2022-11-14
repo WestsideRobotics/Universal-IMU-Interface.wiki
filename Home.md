@@ -86,7 +86,7 @@ In a connected DS app, touch the 3-dots icon at top right, then touch `Configure
 
 When done, **save** and **activate** this configuration.
 
-_If a Blocks OpMode is open at the computer's programming screen, close and re-open that OpMode to capture this new configuration.  Blocks are provided only for devices in the configuration that's active **upon opening** an OpMode._
+_If a Blocks OpMode is open at the computer's programming screen, close and re-open that OpMode to capture this updated configuration.  Blocks are provided only for devices in the configuration that's active **upon opening** an OpMode._
 
 <p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/Universal-IMU-Interface/wiki#Introduction---Universal-IMU-Interface]]</i><p>
 
