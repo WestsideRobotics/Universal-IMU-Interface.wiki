@@ -58,7 +58,7 @@ Examples might include:
 - robot's left wheels are raised, on an obstacle
 - robot is tilted forward on its front 4 wheels (of 6-wheel West Coast Drive)
 - robot has tipped over (!)
-- old Expansion Hub is placed on a tilting mechanism
+- old Expansion Hub is mounted on a tilting mechanism
 
 The FTC SDK can also provide values for **angular velocity**, which is the rate of change (degrees per second) for Roll, Pitch or Yaw.
 
