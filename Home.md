@@ -434,7 +434,7 @@ _An exception, or loophole, is that "reset" Heading/Yaw values might still be va
 Here's the official FTC Javadocs description for `resetYaw()`:
 >Resets the robot's yaw angle to 0. After calling this method, the reported orientation will be relative to the robot's position when this method is called, as if the robot was perfectly level right now. That is to say, the pitch and yaw will be ignored when this method is called.
 
-_The Javadocs' statement 'resets to 0' should be read in the context of the previous discussion.  In certain off-axis Hub orientations, the Yaw value might not actually display as zero._
+_The Javadocs' statement 'resets to 0' should be read in the context of the previous discussion.  In certain off-axis Hub orientations, a reset Yaw value might not actually display as zero._
 
 If `resetYaw()` does not meet your needs, consider other code-based choices:
 
